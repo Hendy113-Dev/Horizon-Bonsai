@@ -54,7 +54,7 @@ section{padding:86px 0}.head{display:flex;justify-content:space-between;gap:30px
 .optional-field{position:relative;width:100%}.optional-field input{width:100%;padding-right:85px}.optional-text{position:absolute;right:15px;top:50%;transform:translateY(-50%);font-size:12px;font-style:italic;color:var(--muted);pointer-events:none}.optional-field input:not(:placeholder-shown)+.optional-text{display:none}
 
 /* Botanical banner borders — decorative only, shared by every page. */
-.nav,.footer{background-image:url('../images/header-botanical.svg'),url('../images/footer-botanical.svg');background-position:center top,center bottom;background-repeat:no-repeat;background-size:max(100%,1000px) 45px,max(100%,1000px) 37px}
+.nav,.footer{background-image:url('../images/header-botanical.png'),url('../images/footer-botanical.png');background-position:center top,center bottom;background-repeat:no-repeat;background-size:max(100%,1000px) 45px,max(100%,1000px) 37px}
 .nav{background-color:#08231a}
 .footer{background-color:#08261c;background-size:max(100%,1000px) 29px,max(100%,1000px) 30px}
 @media(max-width:980px){.nav{background-size:max(100%,900px) 34px,max(100%,900px) 29px}}
