@@ -52,3 +52,14 @@ section{padding:86px 0}.head{display:flex;justify-content:space-between;gap:30px
 
 /* Contact form - optional field */
 .optional-field{position:relative;width:100%}.optional-field input{width:100%;padding-right:85px}.optional-text{position:absolute;right:15px;top:50%;transform:translateY(-50%);font-size:12px;font-style:italic;color:var(--muted);pointer-events:none}.optional-field input:not(:placeholder-shown)+.optional-text{display:none}
+
+/* Botanical banner borders — decorative only, shared by every page. */
+.nav,.footer{background-image:url('../images/header-botanical.svg'),url('../images/footer-botanical.svg');background-position:center top,center bottom;background-repeat:no-repeat;background-size:max(100%,1000px) 45px,max(100%,1000px) 37px}
+.nav{background-color:#08231a}
+.footer{background-color:#08261c;background-size:max(100%,1000px) 29px,max(100%,1000px) 30px}
+@media(max-width:980px){.nav{background-size:max(100%,900px) 34px,max(100%,900px) 29px}}
+@media(max-width:720px){.nav{background-size:900px 28px,900px 25px}.footer{background-size:900px 31px,900px 32px}}
+
+/* Keep the contact form aligned even on narrow phones. */
+.contact-grid>*,.form>*{min-width:0}.form input,.form textarea{max-width:100%}.form .optional-field{min-width:0}.form .optional-field input{width:100%;padding-right:85px}.optional-text{white-space:nowrap}
+@media(max-width:360px){.form .optional-field input{padding-right:74px;font-size:14px}.optional-text{right:10px;font-size:11px}}
